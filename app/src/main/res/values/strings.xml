@@ -1,0 +1,170 @@
+<resources>
+    <string name="app_name">LogLens</string>
+
+    <!-- Navigation -->
+    <string name="nav_inspect">Inspect</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_ai_fix">AI Fix</string>
+    <string name="nav_report">Report</string>
+    <string name="nav_history">History</string>
+
+    <!-- Inspect Screen -->
+    <string name="inspect_hero_title">LogLens Diagnostics</string>
+    <string name="inspect_hero_subtitle">Parse Logcat, crashes &amp; ANRs — generate root-cause fixes with AI</string>
+    <string name="inspect_input_label">Logcat / Crash Stack Trace / Properties</string>
+    <string name="inspect_input_placeholder">Paste logcat output, exception trace, ANR log, or system properties…</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_import_file">Import File</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_analyze_ai">Analyze with AI</string>
+    <string name="action_parse_only">Inspect Logs</string>
+    <string name="samples_section_title">Quick Sample Logs</string>
+    <string name="ai_lang_label">AI Language</string>
+    <string name="ai_lang_bn">বাংলা</string>
+    <string name="ai_lang_en">English</string>
+    <string name="live_parse_title">Live Parse Preview</string>
+    <string name="file_imported_prefix">Imported:</string>
+
+    <!-- Log Explorer Screen -->
+    <string name="logs_title">Log Explorer</string>
+    <string name="logs_search_hint">Search tag, message, or exception…</string>
+    <string name="logs_device_props">Device Properties</string>
+    <string name="logs_empty_title">No logs parsed yet</string>
+    <string name="logs_empty_subtitle">Paste a Logcat dump or import a .txt, .log, or .zip file on the Inspect tab.</string>
+    <string name="logs_no_match">No entries match the active filter or search query.</string>
+    <string name="action_analyze_entry">Diagnose Entry</string>
+
+    <!-- AI Fix Screen -->
+    <string name="ai_title">AI Root Cause &amp; Fix</string>
+    <string name="ai_idle_title">Ready to diagnose</string>
+    <string name="ai_idle_subtitle">Paste or import logs and tap “Analyze with AI” to generate structured root-cause analysis, line-level insights, and Kotlin fixes.</string>
+    <string name="ai_loading_title">Analyzing stack traces…</string>
+    <string name="ai_loading_subtitle">Scanning severity spikes, thread states, and system properties to pinpoint the root cause.</string>
+    <string name="ai_section_summary">Executive Summary</string>
+    <string name="ai_section_root_cause">Root Cause Analysis</string>
+    <string name="ai_section_insights">Line-Level Insights</string>
+    <string name="ai_section_fixes">Actionable Code Fixes</string>
+    <string name="ai_section_prevention">Prevention Tips</string>
+    <string name="action_retry">Retry Analysis</string>
+    <string name="action_open_report">Open QA Report</string>
+    <string name="action_copy_code">Copy Code</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+
+    <!-- Report Screen -->
+    <string name="report_title">QA Report &amp; Export</string>
+    <string name="report_checklist_title">QA Verification Checklist</string>
+    <string name="report_markdown_title">Markdown Report Preview</string>
+    <string name="action_copy_markdown">Copy MD</string>
+    <string name="action_share_report">Share Report</string>
+    <string name="action_save_history">Save to History</string>
+    <string name="report_saved_toast">Saved to History</string>
+    <string name="report_empty_title">No report generated yet</string>
+    <string name="report_empty_subtitle">Run an AI diagnosis to generate an interactive QA checklist and exportable Markdown report.</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Diagnostic History</string>
+    <string name="history_empty_title">No saved reports yet</string>
+    <string name="history_empty_subtitle">Completed diagnostic sessions are saved locally here so you can reopen or share them anytime.</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_open">Open</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="dialog_delete_title">Delete report?</string>
+    <string name="dialog_delete_body">This will permanently remove this saved diagnostic report from local history.</string>
+
+    <!-- Follow-up AI Chat -->
+    <string name="ai_chat_title">Ask Follow-Up on This Crash</string>
+    <string name="ai_chat_subtitle">Ask about edge cases, Jetpack Compose refactors, or unit tests</string>
+    <string name="ai_chat_hint">Ask a follow-up question…</string>
+    <string name="ai_chat_send">Send</string>
+    <string name="ai_chat_thinking">Drafting reply…</string>
+    <string name="ai_chat_clear">Clear chat</string>
+
+    <!-- PDF Export & Report Status -->
+    <string name="action_export_pdf">PDF</string>
+    <string name="action_share_md">Share MD</string>
+    <string name="pdf_exporting">Generating PDF…</string>
+    <string name="pdf_export_failed">Failed to generate PDF report</string>
+    <string name="status_label">Status</string>
+    <string name="status_open">OPEN</string>
+    <string name="status_fixed">FIXED</string>
+    <string name="status_ignored">IGNORED</string>
+
+    <!-- Stack Frame Highlighting -->
+    <string name="stack_app_only">App frames only</string>
+    <string name="stack_show_all">All frames</string>
+    <string name="stack_legend_app">App frame</string>
+    <string name="stack_legend_sdk">Android SDK / library</string>
+
+    <!-- History Search & Filter -->
+    <string name="history_search_hint">Search title, source, or device…</string>
+    <string name="history_no_match">No saved reports match your search or status filter.</string>
+
+    <!-- Screenshot Vision & Privacy Redaction -->
+    <string name="action_attach_screenshot">Screenshot</string>
+    <string name="screenshot_attached_title">Crash Screenshot Attached</string>
+    <string name="screenshot_attached_subtitle">Gemini Vision will inspect this image for stack traces &amp; errors</string>
+    <string name="action_remove_screenshot">Remove screenshot</string>
+    <string name="privacy_redact_title">Auto-redact secrets</string>
+    <string name="privacy_redact_subtitle">Mask emails, Bearer/JWT tokens &amp; API keys before AI analysis</string>
+    <string name="privacy_preview_action">Preview</string>
+    <string name="privacy_dialog_title">Redacted Preview</string>
+    <string name="privacy_dialog_close">Close</string>
+
+    <!-- Duplicate Error Grouping -->
+    <string name="logs_group_duplicates">Group duplicates</string>
+
+    <!-- Severity Chart & Top Tags -->
+    <string name="logs_overview_title">Severity Breakdown</string>
+    <string name="logs_top_tags_title">Top Tags</string>
+
+    <!-- JUnit Regression Test Generator -->
+    <string name="test_gen_title">Regression Unit Test</string>
+    <string name="test_gen_subtitle">Generate a JUnit test reproducing this bug and verifying the fix</string>
+    <string name="test_gen_action">Generate JUnit Test</string>
+    <string name="test_gen_loading">Generating Kotlin JUnit test…</string>
+    <string name="test_gen_regenerate">Regenerate</string>
+
+    <!-- Trends & Compare -->
+    <string name="trends_title">Crash Trends</string>
+    <string name="compare_toggle">Compare</string>
+    <string name="compare_cancel">Done</string>
+    <string name="compare_action">Compare 2 Reports</string>
+    <string name="compare_hint">Select any 2 saved reports to compare side by side</string>
+    <string name="compare_dialog_title">Report Comparison</string>
+    <string name="compare_metadata_title">Metadata &amp; Artifacts</string>
+    <string name="compare_severity_deltas">Severity Count Deltas</string>
+    <string name="compare_root_cause_title">Root Cause Comparison</string>
+
+    <!-- Developer Notes & Pinning -->
+    <string name="notes_title">Developer Notes</string>
+    <string name="notes_hint">Add reproduction steps, ticket links, or fix notes…</string>
+    <string name="notes_save">Save Notes</string>
+    <string name="notes_saved_badge">Note</string>
+    <string name="test_saved_badge">Test</string>
+
+    <!-- Regex Search & Custom Redaction Rules -->
+    <string name="logs_regex_mode">Regex</string>
+    <string name="logs_regex_invalid">Invalid regex pattern</string>
+    <string name="privacy_rules_button">Rules &amp; Preview</string>
+    <string name="privacy_custom_rules_title">Custom Redaction Rules</string>
+    <string name="privacy_custom_rule_hint">Token, domain, or regex (e.g. EMP-\\d+)</string>
+    <string name="privacy_custom_rule_add">Add</string>
+    <string name="privacy_custom_rules_empty">No custom rules yet. Matches are masked as [REDACTED_CUSTOM].</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_hero_banner">LogLens optical diagnostic banner</string>
+    <string name="cd_empty_history">No saved diagnostic reports illustration</string>
+    <string name="cd_toggle_theme">Toggle dark or light theme</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_expand_entry">Expand log entry details</string>
+    <string name="cd_copy_entry">Copy log entry</string>
+    <string name="cd_delete_report">Delete saved report</string>
+    <string name="cd_send_chat">Send follow-up question</string>
+    <string name="cd_cycle_status">Change report status</string>
+    <string name="cd_screenshot_preview">Attached crash screenshot preview</string>
+    <string name="cd_severity_chart">Proportional log severity distribution bar</string>
+    <string name="cd_trends_chart">Proportional report status distribution bar</string>
+    <string name="cd_pin_report">Pin or unpin saved report</string>
+    <string name="cd_remove_rule">Remove custom redaction rule</string>
+</resources>
+

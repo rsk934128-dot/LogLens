@@ -1,0 +1,6 @@
+{
+  "name": "LogLens",
+  "description": "AI-powered Android Diagnostic & Logcat Analysis Tool for parsing crashes, ANRs, StrictMode alerts, and generating actionable code fixes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
